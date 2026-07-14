@@ -198,6 +198,4 @@ See `figures/` for the full set of charts and `reports/Final_Project_Report.docx
 
 ---
 
-## 📄 License
 
-Add your preferred license here (e.g. MIT).
