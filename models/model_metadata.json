@@ -1,0 +1,43 @@
+{
+  "model_name": "LogisticRegression_tuned",
+  "features_numeric": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "num_addon_services",
+    "avg_monthly_spend",
+    "has_streaming",
+    "has_security_bundle",
+    "has_multiple_services",
+    "log_total_charges",
+    "high_risk_profile"
+  ],
+  "features_categorical": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "tenure_group"
+  ],
+  "test_metrics": {
+    "accuracy": 0.741,
+    "precision": 0.5077,
+    "recall": 0.7968,
+    "f1": 0.6202,
+    "roc_auc": 0.8455
+  },
+  "trained_rows": 8278,
+  "test_rows": 1409
+}

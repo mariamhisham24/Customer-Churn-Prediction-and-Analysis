@@ -1,0 +1,3 @@
+,accuracy,precision,recall,f1,roc_auc
+LogisticRegression_tuned,0.741,0.5077,0.7968,0.6202,0.8455
+GradientBoosting_tuned,0.7821,0.584,0.623,0.6028,0.8396
